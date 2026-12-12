@@ -1,31 +1,28 @@
-## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Terminess+Nerd+Font+Mono&size=20&duration=2000&pause=500&color=00F712&background=FFFFFF00&vCenter=true&random=true&width=540&height=40&lines=Hi%2C+I'm+synix!;currently%3A+spamming+F5+in+IDA;currently%3A+shadowboxing+security+solutions;currently%3A+developing+evasive+malware+payload;currently%3A+configuring+custom+C2+frameworks;currently%3A+evading+EDRs+and+AVs;currently%3A+pivoting+through+internal+networks+for+lateral+movement)](https://git.io/typing-svg)
-<h3 align="center">🔒 Exploring red teaming & penetration testing — turning curiosity into offensive security skills.</h3>
-
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Synix_07) 
-
-- 🌱 Passionate about offensive security — actively learning **Red Teaming**, **Penetration Testing**, **Bug Bounty**.
-
-- 💬 Ask me about **Cybersecurity, Bug Bounty, Penetration testing**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/synix_07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="synix_07" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/nisarg-vegadava" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nisarg vegadava" height="30" width="40" /></a>
-<br>
-<br>
-<a href="https://tryhackme.com/p/0x5yn1x"><img src="https://tryhackme-badges.s3.amazonaws.com/0x5yn1x.png" alt="TryHackMe" align="middle"></a> &nbsp;&nbsp;
-<a href="https://syn1x.gitbook.io/synixs-field-manual"><img src="https://github.com/0xsynix/0xsynix/blob/main/assets/GitBook%20-%20Icon%20-%20Light.png" alt="GitBook" width="70" height="70" align="middle"></a> 
+```
+┌─[ synix@arch ]
+└──╼ $ whoami
+> Security researcher focused on Cloud & SaaS Security and bug bounty.
+```
 
 
-</p>
+```
+┌─[ synix@arch ]
+└──╼ $ interests
+> Penetration Testing and Red Teaming
+> DevSecOps & CI/CD Security
+> AI Security
+> Container Security
+```
 
----
+```
+┌─[ synix@arch ]
+└──╼ $ connect
+> Connect me if you share similar intrests
+```
 
-### 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=0xsynix&theme=transparent&hide_border=false&include_all_commits=false&count_private=false) &nbsp;
-![](https://nirzak-streak-stats.vercel.app/?user=0xsynix&theme=transparent&hide_border=false)<br/> <br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=0xsynix&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-
-#### 🔝 Top Contributed Repo:
-![](https://github-contributor-stats.vercel.app/api?username=0xsynix&limit=5&theme=transparent&combine_all_yearly_contributions=true)
+```
+┌─[ synix@arch ]
+└──╼ $ open
+> curl https://0xsynix.github.io
+```
